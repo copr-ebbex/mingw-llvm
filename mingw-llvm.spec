@@ -29,7 +29,7 @@
 
 Name:           mingw-llvm
 Version:        1
-Release:        3%{?dist}
+Release:        4%{?dist}
 Summary:        LLVM based cross toolchain drivers for MinGW targets
 
 License:        GPL-2.0-or-later
@@ -399,6 +399,10 @@ exit $rc
 
 
 %changelog
+* Sat Sep 19 2026 Erik Berg <fedora@slipsprogrammor.no> - 1-4
+- Rebuild for clang 23: the bootstrap pass at this release outranks the
+  published 1-3, so mingw-compiler-rt 23 can build before the full pass
+
 * Mon Aug 24 2026 Erik Berg <fedora@slipsprogrammor.no> - 1-3
 - Drop the supplement targets' cpp driver: mingw-cpp owns <triplet>-cpp,
   so installing the clang supplements next to the full GCC toolchain hit
